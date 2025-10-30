@@ -1,0 +1,1 @@
+ALTER TABLE "companies" ADD COLUMN "key_person" text NOT NULL;
